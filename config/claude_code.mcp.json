@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "youtube-transcript": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "youtube_mcp"],
+      "env": {
+        "YOUTUBE_MCP_DEFAULT_LANGUAGE": "en",
+        "YOUTUBE_MCP_OUTPUT_DIR": "C:/path/to/Yt-to-transcript-MCP/transcripts"
+      }
+    }
+  }
+}

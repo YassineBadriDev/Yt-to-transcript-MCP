@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "youtube-transcript": {
+      "command": "python",
+      "args": ["-m", "youtube_mcp"],
+      "cwd": "C:/path/to/Yt-to-transcript-MCP",
+      "env": {
+        "YOUTUBE_MCP_DEFAULT_LANGUAGE": "en",
+        "YOUTUBE_MCP_OUTPUT_DIR": "C:/path/to/Yt-to-transcript-MCP/transcripts"
+      },
+      "timeout": 300000,
+      "trust": false
+    }
+  }
+}

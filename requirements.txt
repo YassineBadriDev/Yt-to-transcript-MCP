@@ -1,0 +1,10 @@
+# Core requirements (Python 3.10+)
+mcp>=1.9.0,<2
+youtube-transcript-api>=0.6.2,<2
+yt-dlp>=2024.1.1
+uvicorn>=0.30.0
+starlette>=0.37.0
+
+# Optional: audio -> text fallback for videos with no captions.
+# Requires the ffmpeg binary on PATH as well.
+# faster-whisper>=1.0.0

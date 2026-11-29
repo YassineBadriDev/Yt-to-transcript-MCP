@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youtube-transcript-mcp"
+version = "1.0.0"
+description = "An MCP server that converts YouTube videos into transcripts (Claude, Gemini, ChatGPT)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "mcp>=1.9.0,<2",
+    "youtube-transcript-api>=0.6.2,<2",
+    "yt-dlp>=2024.1.1",
+    "uvicorn>=0.30.0",
+    "starlette>=0.37.0",
+]
+
+[project.optional-dependencies]
+# Only needed for videos that have NO captions at all (audio -> text with Whisper).
+# Also requires the `ffmpeg` binary on your PATH.
+whisper = ["faster-whisper>=1.0.0"]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+youtube-transcript-mcp = "youtube_mcp.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
